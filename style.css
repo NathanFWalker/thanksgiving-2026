@@ -90,6 +90,7 @@ h2{font:700 1.5rem/1.1 var(--display);letter-spacing:-.01em;margin:0 0 .8rem}
 .track{position:relative;height:calc(var(--lanes) * 2.5rem + .55rem)}
 .gbar{position:absolute;left:calc(var(--s) / var(--span) * 100%);width:calc(var(--d) / var(--span) * 100% - 3px);top:calc(var(--lane) * 2.5rem + .5rem);height:2.05rem;border-radius:7px;background:var(--c);color:#fff;font-weight:700;font-size:.9rem;line-height:2.05rem;padding:0 .55rem;white-space:nowrap}
 .gbar.open{background:transparent;border:2px dashed var(--c);color:var(--c);line-height:calc(2.05rem - 4px);padding:0 .4rem}
+.gbar:not(.short){overflow:hidden;text-overflow:ellipsis}
 .gbar.short{padding:0}
 .gbar.short span{position:absolute;left:calc(100% + .4rem);color:var(--c)}
 .gbar.short.left span{left:auto;right:calc(100% + .4rem)}

@@ -46,10 +46,10 @@ const ROWS=[
  ["Rotisserie","rotisserie",[["12:30",30,"Charcoal",0,"open"],["13:00",90,"Rotisserie turkey",0],["14:30",30,"Off at 165°F",0,"open"]]],
  ["Oven","oven",[["13:15",15,"Preheat",0,"short left"],["13:30",75,"Boneless turkey",0],["15:00",45,"Stuffing",0],
                  ["14:30",50,"Ham, covered",1],["15:45",12,"Rolls",1,"short left"],
-                 ["15:00",30,"Sweet potatoes",2],["15:30",15,"Topped",2]]],
+                 ["15:00",30,"Sweet potatoes",2],["15:30",15,"Topped",2,"short"]]],
  ["Stove","stove",[["15:00",40,"Boil potatoes",0],["15:15",35,"Gravy",1]]],
  ["Air fryer","airfryer",[["15:20",12,"Glaze ham",0,"short"]]],
- ["Cooler","cooler",[["14:00",30,"Hot water",0],["14:30",15,"",0,"open"],["14:45",55,"Rotisserie turkey",0],["14:45",55,"Boneless turkey",1]]],
+ ["Cooler","cooler",[["14:00",30,"Hot water",0],["14:45",55,"Rotisserie turkey",0],["14:45",55,"Boneless turkey",1]]],
  ["Counter","table",[["15:40",18,"Whip potatoes, carve",0,"short left"]]]
 ];
 
