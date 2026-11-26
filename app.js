@@ -15,10 +15,10 @@ const S=[
  {id:"rotis-on",t:"13:00",st:"rotisserie",text:"Rotisserie turkey on. Expect 1½ to 2 hours, and add fresh charcoal about every 45 minutes."},
  {id:"preheat",t:"13:15",st:"oven",text:"Preheat the oven to 350°F."},
  {id:"boneless-in",t:"13:30",st:"oven",text:"Boneless turkey into the oven."},
- {id:"cooler",t:"14:15",st:"cooler",text:"Fill the cooler with hot tap water to preheat it."},
- {id:"ham-in",t:"14:30",st:"oven",text:"Ham into the oven, covered. Start checking the rotisserie turkey."},
- {id:"rotis-off",t:"14:45",label:"~2:45",st:"rotisserie",text:"Rotisserie turkey off when the thigh reads 165°F, any time from 2:30 to 3:00. Before 2:45 it goes in the cooler; later, rest it under loose foil."},
- {id:"boneless-out",t:"14:45",st:"cooler",text:"Boneless turkey out at 160°F in the breast, 175°F in the thigh. Dump the cooler water, wrap the turkey in foil and pack it in the cooler with towels."},
+ {id:"cooler",t:"14:00",st:"cooler",text:"Fill the cooler with hot tap water to preheat it."},
+ {id:"ham-in",t:"14:30",st:"oven",text:"Ham into the oven, covered. Dump the cooler water and start checking the rotisserie turkey."},
+ {id:"rotis-off",t:"14:45",label:"~2:45",st:"rotisserie",text:"Rotisserie turkey off when the thigh reads 165°F, any time from 2:30 to 3:00. Wrap it in foil and put it in the cooler with towels."},
+ {id:"boneless-out",t:"14:45",st:"cooler",text:"Boneless turkey out at 160°F in the breast, 175°F in the thigh. Wrap it in foil and add it to the cooler."},
  {id:"sides-in",t:"15:00",st:"oven",text:"Stuffing and sweet potatoes into the oven. Put the potato water on to boil."},
  {id:"gravy",t:"15:15",st:"stove",text:"Start the gravy. Potatoes go into the boiling water."},
  {id:"ham-glaze",t:"15:20",st:"airfryer",text:"Ham out of the oven at about 125°F. Glaze and top it, then air fry about 10 minutes to 140°F."},
@@ -49,7 +49,7 @@ const ROWS=[
                  ["15:00",30,"Sweet potatoes",2],["15:30",15,"Topped",2]]],
  ["Stove","stove",[["15:00",40,"Boil potatoes",0],["15:15",35,"Gravy",1]]],
  ["Air fryer","airfryer",[["15:20",12,"Glaze ham",0,"short"]]],
- ["Cooler","cooler",[["14:15",30,"Hot water",0],["14:45",55,"Holding boneless turkey",0]]],
+ ["Cooler","cooler",[["14:00",30,"Hot water",0],["14:30",15,"",0,"open"],["14:45",55,"Rotisserie turkey",0],["14:45",55,"Boneless turkey",1]]],
  ["Counter","table",[["15:40",18,"Whip potatoes, carve",0,"short left"]]]
 ];
 
