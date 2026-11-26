@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Thanksgiving admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="admin">
+
+<div class="next" aria-live="polite">
+  <div class="next-in">
+    <span class="next-time" id="nt"></span>
+    <span class="next-text"><small>Next up</small><span id="nx"></span></span>
+    <span class="next-rel" id="nr"></span>
+  </div>
+</div>
+
+<main>
+  <h1>Thanksgiving admin</h1>
+  <p class="lede">Tap a step to tick it off. Everyone on the viewer page sees it within a second or two.</p>
+
+  <div class="progress">
+    <div class="progress-top"><span id="count"></span></div>
+    <div class="meter"><i id="fill"></i></div>
+    <p class="sync" id="sync">Connecting</p>
+    <button type="button" class="reset" id="reset">Untick everything</button>
+  </div>
+
+  <div class="cols">
+    <section>
+      <h2>The plan</h2>
+      <ol id="steps"></ol>
+    </section>
+    <div class="side">
+      <section>
+        <h2>Done when</h2>
+        <dl class="temps" id="temps"></dl>
+      </section>
+      <section class="menu">
+        <h2>The menu</h2>
+        <div id="menu"></div>
+      </section>
+      <section>
+        <h2>Keep in mind</h2>
+        <ul class="notes" id="notes"></ul>
+      </section>
+    </div>
+  </div>
+
+  <section class="gantt">
+    <h2>What's running where</h2>
+    <div class="chart-scroll"><div class="chart" id="chart"></div></div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
